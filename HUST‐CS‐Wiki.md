@@ -1,0 +1,9 @@
+<html>
+<body>
+<html><body><h2>🌟 About</h2><p><strong>HUST-CS</strong> is a personal and open course archive for Computer Science students at <strong>Huazhong University of Science and Technology</strong>.</p><p>This repository collects learning materials from multiple CS-related courses, including lecture slides, programming assignments, lab reports, experiment materials, notes, and reference resources.</p>
+
+<h2>📦 Repository Contents</h2><p>Each course folder may include:</p><ul><li><p>📝 Lecture notes</p></li><li><p>💻 Source code</p></li><li><p>🧪 Lab materials</p></li><li><p>📊 Course projects</p></li><li><p>📄 Reports and references</p></li><li><p>🎞️ Slides and courseware</p></li></ul><h2>🚀 Quick Start</h2><p>Clone this repository:</p><pre><code class="language-bash">git clone https://github.com/Nuyoahwjl/HUST-CS.git
+</code></pre><p>Enter the project folder:</p><pre><code class="language-bash">cd HUST-CS
+</code></pre><p>Then browse the course folders you need.</p><h2>🤝 Contribution</h2><p>Contributions are welcome.</p><p>You can help by:</p><ul><li><p>🐛 Reporting problems in course materials</p></li><li><p>📚 Adding missing notes or resources</p></li><li><p>🧹 Improving file organization</p></li><li><p>✨ Updating outdated content</p></li><li><p>🌍 Making the repository easier to use</p></li></ul><p>Please keep all materials clean, legal, and useful for learning.</p><h2>⚠️ Notice</h2><p>This repository is for <strong>learning and reference purposes only</strong>.</p><p>Please respect course rules, academic integrity, copyright requirements, and the original authors of all materials.</p><p>Do not use this repository for plagiarism or improper submission.</p>
+</body>
+</html>
